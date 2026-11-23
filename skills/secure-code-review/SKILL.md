@@ -5,7 +5,7 @@ license: MIT
 compatibility: Any agent that reads SKILL.md and can read files and run read-only git commands.
 metadata:
   author: Thakur Dishant Kumar
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 # Secure Code Review
 

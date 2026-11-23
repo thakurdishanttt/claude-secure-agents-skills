@@ -5,7 +5,7 @@ license: MIT
 compatibility: Any agent that reads SKILL.md (Claude Code, Cursor, Codex, Copilot and others). No scripts, no network access needed.
 metadata:
   author: Thakur Dishant Kumar
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 # AI & Application Security Standard
 

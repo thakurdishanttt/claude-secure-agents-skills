@@ -4,7 +4,7 @@ description: Build a feature end to end under security gates - size the work, pl
 compatibility: Any coding agent that reads SKILL.md, can edit files and run tests. Uses subagents for planning and review when the agent supports them (e.g. Claude Code); otherwise runs every gate itself.
 metadata:
   author: Thakur Dishant Kumar
-  version: "1.2.1"
+  version: "1.2.2"
 ---
 # Secure Feature Build
 

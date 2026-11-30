@@ -4,7 +4,7 @@ description: Security review of infrastructure as code and pipelines - Terraform
 compatibility: Any agent that reads SKILL.md and can read files. No network access or cloud credentials needed.
 metadata:
   author: Thakur Dishant Kumar
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 # Infrastructure-as-Code Security Review
 

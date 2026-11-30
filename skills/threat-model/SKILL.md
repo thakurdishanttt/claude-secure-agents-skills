@@ -4,7 +4,7 @@ description: Threat model for a feature, service or AI/agent system: trust bound
 compatibility: Any agent that reads SKILL.md and can read the codebase. No network access needed.
 metadata:
   author: Thakur Dishant Kumar
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 # Threat Model
 

@@ -4,7 +4,7 @@ description: Vet a package, SDK, model API or MCP server: CVEs, maintenance, lic
 compatibility: Needs web search or fetch to check advisories and package registries; works in any agent that reads SKILL.md.
 metadata:
   author: Thakur Dishant Kumar
-  version: "1.2.0"
+  version: "1.2.1"
 ---
 # Dependency Vetting
 
